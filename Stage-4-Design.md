@@ -10,4 +10,4 @@ For the Stage 4 assignment, we
 
 5.    Updated GitHub accordingly with our new accomplishments
 
-To see our document for our Stage 4 Design:[Click Here](https://github.com/TCNJ-degoodj/stage-v-group-2/blob/main/docs/StageIVDesign.pdf)
+To see our document for our Stage 4 Design: [Click Here](https://github.com/TCNJ-degoodj/stage-v-group-2/blob/main/docs/UpdatedStageIV.pdf)
