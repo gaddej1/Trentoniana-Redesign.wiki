@@ -2,4 +2,4 @@
 
 2. All source code must follow good programming guidelines,  be user-friendly,  implement elegant and efficient algorithms,  and handle errors gracefully.  Every source code file must have identification  (maintenance)  information,  including the name(s)  of person(s)  primarily responsible for that code. Code must be well documented. 
 
-3.Create issues to assign tasks to each team member and update existing ones.  Create new issues for tasks that need to be completed or can be added in a  future version of the application.
+3. Create issues to assign tasks to each team member and update existing ones.  Create new issues for tasks that need to be completed or can be added in a  future version of the application.
