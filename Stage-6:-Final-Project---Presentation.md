@@ -1,0 +1,1 @@
+After many hours of hard work, we feel our project is in more than an acceptable state to submit. The project has almost full capability, only lacking a few features that with more time could have been implemented. We added more features that were not in our Stage V version of the project, most notably the ability to add, update, and delete based on topic / category. 
