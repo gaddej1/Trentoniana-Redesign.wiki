@@ -10,8 +10,8 @@ For this milestone of the project, we completed the following:
 
 5. Github was managed and updated accordingly with the tasks we had to complete and overcome.
 
-Populate File: [Click Here] (https://github.com/gaddej1/Trentoniana-Redesign/blob/main/docs/UpdatedStageVPopulate.sql)
+Populate File: [Click Here](https://github.com/gaddej1/Trentoniana-Redesign/blob/main/docs/UpdatedStageVPopulate.sql)
 
-Transactions File: [Click Here] (https://github.com/gaddej1/Trentoniana-Redesign/blob/main/docs/UpdatedTransactions.sql)
+Transactions File: [Click Here](https://github.com/gaddej1/Trentoniana-Redesign/blob/main/docs/UpdatedTransactions.sql)
 
-Drop File: [Click Here] (https://github.com/gaddej1/Trentoniana-Redesign/blob/main/docs/UpdatedStage5DropFile.sql)
+Drop File: [Click Here](https://github.com/gaddej1/Trentoniana-Redesign/blob/main/docs/UpdatedStage5DropFile.sql)
