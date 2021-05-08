@@ -1,0 +1,1 @@
+This is the cumulative final report for the Trentoniana Redesign project: [Click here](https://github.com/TCNJ-degoodj/stage-v-group-2/blob/main/docs/FinalReport.pdf)
