@@ -1,1 +1,1 @@
-This is the cumulative final report for the Trentoniana Redesign project: [Click Here](https://github.com/TCNJ-degoodj/stage-v-group-2/blob/main/docs/FinalReport.pdf)
+This is the cumulative final report for the Trentoniana Redesign project: [Click Here](https://github.com/gaddej1/Trentoniana-Redesign/blob/main/docs/FinalReport.pdf)
